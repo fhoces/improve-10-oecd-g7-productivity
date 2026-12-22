@@ -1,0 +1,4 @@
+scenario,published,k,dA,exposure_va_weighted,cum_tfp_10y,compound_tfp,compound_tfp_gap_pct,linear,linear_gap_pct,compound_lp,compound_lp_gap_pct,wrong_unweighted,wrong_no_lp_mult
+slow,0.41,0.2146,0.27,0.3417,0.02768,0.4101,0.03,0.4152,1.27,0.4077,-0.57,0.3257,0.2734
+medium,0.99,0.2994,0.4369,0.5174,0.06781,0.9873,-0.27,1.0171,2.74,0.9734,-1.68,0.8069,0.6582
+rapid,1.28,0.3785,0.5664,0.5174,0.08791,1.2692,-0.84,1.3186,3.02,1.2463,-2.63,1.0387,0.8461

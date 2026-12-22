@@ -1,0 +1,44 @@
+data checks (step 1), ours against the paper:
+five most exposed sectors, US value-added share: ours 0.254, paper "about one quarter" (PDF page 14, Figure 5 text): PASS
+VA-weighted baseline exposure, US: ours 0.342, companion paper "around 35%" (its PDF page 19): PASS
+VA-weighted expanded exposure, US: ours 0.517 (no printed target)
+data checks (step 2):
+current adoption read off Figure 9 against Table B.4 (percent, ours/paper): JPN 1.82/1.9, ITA 2.20/2.2, FRA 3.20/3.1, DEU 4.71/4.8, GBR 5.34/5.4, CAN 5.72/5.7, USA 5.97/6.1: PASS (within 0.15)
+speed per scenario, spread over the seven countries: slow 0.2146 (0.2123 to 0.2166); medium 0.2994 (0.2976 to 0.3014); rapid 0.3785 (0.3768 to 0.3811): PASS (within 0.01)
+speeds against Figure B.5 panel B, read by eye (mobile about 0.385, internet about 0.297; no electricity point): rapid 0.3785, medium 0.2994
+tier1 slow   compound_tfp  ours 0.410  paper 0.41  gap +0.0%  MATCH (4 percent band); rounds to printed: yes
+tier1 slow   linear        ours 0.415  paper 0.41  gap +1.3%  MATCH (4 percent band); rounds to printed: no
+tier1 slow   compound_lp   ours 0.408  paper 0.41  gap -0.6%  MATCH (4 percent band); rounds to printed: yes
+tier1 slow   wrong variants (compound_tfp): unweighted mean exposure 0.326, no factor 1.5 0.273  (paper 0.41)
+tier1 medium compound_tfp  ours 0.987  paper 0.99  gap -0.3%  MATCH (4 percent band); rounds to printed: yes
+tier1 medium linear        ours 1.017  paper 0.99  gap +2.7%  MATCH (4 percent band); rounds to printed: no
+tier1 medium compound_lp   ours 0.973  paper 0.99  gap -1.7%  MATCH (4 percent band); rounds to printed: no
+tier1 medium wrong variants (compound_tfp): unweighted mean exposure 0.807, no factor 1.5 0.658  (paper 0.99)
+tier1 rapid  compound_tfp  ours 1.269  paper 1.28  gap -0.8%  MATCH (4 percent band); rounds to printed: no
+tier1 rapid  linear        ours 1.319  paper 1.28  gap +3.0%  MATCH (4 percent band); rounds to printed: no
+tier1 rapid  compound_lp   ours 1.246  paper 1.28  gap -2.6%  MATCH (4 percent band); rounds to printed: no
+tier1 rapid  wrong variants (compound_tfp): unweighted mean exposure 1.039, no factor 1.5 0.846  (paper 1.28)
+tier1 rise in adoption over 10 years, rapid: US ours 56.6 points, paper 57; Italy ours 42.2, paper 43: PASS (within 1 point)
+exposure checks (step 4), computed from public data against the OECD posted file:
+variant kept: OEWS May 2021, tasks with no type in; mean absolute gap over 43 sectors 0.0033 (baseline), 0.0051 (expanded): PASS (0.03 or less)
+all 8 variants: mean absolute gap 0.0042 to 0.0141; correlation of the kept one 0.999 (baseline), 0.999 (expanded)
+largest gaps (expanded, ours less posted): Fishing +0.028; Land trans. +0.023; Water trans. +0.012; Non-met. min +0.010
+VA-weighted exposure: baseline 0.344 (posted 0.342), expanded 0.520 (posted 0.517)
+employment in occupations with a label: 0.930; the rest is left out of the industry means
+tier2 slow   compound_tfp  ours 0.413  paper 0.41  gap +0.6%  MATCH (4 percent band); rounds to printed: yes
+tier2 slow   linear        ours 0.418  paper 0.41  gap +1.9%  MATCH (4 percent band); rounds to printed: no
+tier2 slow   compound_lp   ours 0.410  paper 0.41  gap +0.0%  MATCH (4 percent band); rounds to printed: yes
+tier2 slow   wrong variants (compound_tfp): unweighted mean exposure 0.329, no factor 1.5 0.275  (paper 0.41)
+tier2 medium compound_tfp  ours 0.992  paper 0.99  gap +0.2%  MATCH (4 percent band); rounds to printed: yes
+tier2 medium linear        ours 1.022  paper 0.99  gap +3.2%  MATCH (4 percent band); rounds to printed: no
+tier2 medium compound_lp   ours 0.978  paper 0.99  gap -1.2%  MATCH (4 percent band); rounds to printed: no
+tier2 medium wrong variants (compound_tfp): unweighted mean exposure 0.814, no factor 1.5 0.661  (paper 0.99)
+tier2 rapid  compound_tfp  ours 1.275  paper 1.28  gap -0.4%  MATCH (4 percent band); rounds to printed: yes
+tier2 rapid  linear        ours 1.325  paper 1.28  gap +3.5%  MATCH (4 percent band); rounds to printed: no
+tier2 rapid  compound_lp   ours 1.252  paper 1.28  gap -2.2%  MATCH (4 percent band); rounds to printed: no
+tier2 rapid  wrong variants (compound_tfp): unweighted mean exposure 1.048, no factor 1.5 0.850  (paper 1.28)
+tier2 rise in adoption over 10 years, rapid: US ours 56.6 points, paper 57; Italy ours 42.2, paper 43: PASS (within 1 point)
+US row under the 8 exposure variants (combined codes left out):
+compound_tfp: gaps -3.0 to +0.7 percent; outside the 4 percent band: none
+linear: gaps +0.5 to +3.8 percent; outside the 4 percent band: none
+compound_lp: gaps -4.7 to +0.1 percent; outside the 4 percent band: rapid with May 2019, no-type tasks in: 1.223; rapid with May 2019, no-type tasks out: 1.220

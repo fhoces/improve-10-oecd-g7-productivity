@@ -1,0 +1,12 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/SectoralProductivityGains_website.xlsx
+improved/inputs/USA2019ttl.csv
+improved/inputs/IOTs_ReadMe.xlsx
+improved/inputs/figures/*.png
+improved/inputs/eloundou/
+improved/inputs/oews/
+improved/inputs/census/
+improved/out/sectors.csv
+improved/out/exposure43_tier2.csv
