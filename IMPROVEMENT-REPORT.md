@@ -168,3 +168,7 @@ In the output files "tier1" is the exposure from the OECD file and "tier2" the e
   the checks and the choices; `inputs/`, the list of sources (`SOURCES.tsv`), our map of sectors (`sector_map.tsv`) and a note on
   the one figure to save (`figures/README.txt`). The data files are not included,
   nor are two outputs that carry values of the OECD's file (`out/sectors.csv`, `out/exposure43_tier2.csv`): steps 1 and 4 write them.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 6 of 6, does not change.
