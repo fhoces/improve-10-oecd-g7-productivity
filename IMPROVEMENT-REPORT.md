@@ -5,8 +5,8 @@
 | Study | Macroeconomic productivity gains from Artificial Intelligence in G7 economies |
 | Authors | Francesco Filippucci, Peter Gal, Katharina Laengle and Matthias Schief, 2025 |
 | Version used | OECD Artificial Intelligence Papers No. 41, June 2025, https://oecd.ai/en/ai-publications/macroeconomic-productivity-gains-from-artificial-intelligence-in-g7-economies |
-| Census score before | 4 of 7: method described in detail; no code published; the OECD posts a spreadsheet with the results behind the main output (found on 21 December 2026, after our code was written) |
-| Census score after | 7 of 7, by the ruling of the project lead of 22 December 2026 (6 of 7 before it, see section 4): code written by the census project starts from public raw data and gives the US row of Table 2 within 4 percent; marks "our code; adoption and speeds as printed" |
+| Census score before | 3 of 6: method described in detail; no code published; the OECD posts a spreadsheet with the results behind the main output (found on 21 December 2026, after our code was written) |
+| Census score after | 6 of 6, by the ruling of the project lead of 22 December 2026 (5 of 6 before it, see section 4): code written by the census project starts from public raw data and gives the US row of Table 2 within 4 percent; marks "our code; adoption and speeds as printed" |
 | Date | 18 December 2026 (searches, first part of the code); 21 December 2026 (second check, exposures from public data, this report) |
 | Done by | Claude Opus 5.5 (searches, plan, steps 1 to 3) and Claude Opus 5.6 (second check, steps 4 to 6, report), under the census project's improvement protocol |
 | Cost | 12.58 dollars at API list prices: 9.99 for the plan, code and checks of 18 December and 2.59 for the second check |
@@ -15,7 +15,7 @@
 The paper projects how much AI adds to annual labour productivity growth in seven countries, and its authors published
 no code or data. This work adds Python code for the US row of Table 2, from the tasks AI can speed up to the
 growth rate, with sector exposures and weights computed from public data. The three values come out within 4 percent
-of the printed ones (0.41, 0.99 and 1.28 percentage points), which moves the study from 4 to 7 of 7. The project lead ruled on 22 December 2026 that
+of the printed ones (0.41, 0.99 and 1.28 percentage points), which moves the study from 3 to 6 of 6. The project lead ruled on 22 December 2026 that
 assumptions of a study, here current adoption and its speeds, may be taken as printed when its data come from public raw files. The OECD also posts the
 unrounded results for the United States. Ours are within 0.3 percent of them (section 4).
 
@@ -35,7 +35,7 @@ the data of Figure 12: the predicted average annual labour productivity growth d
 points, for each of the seven countries and the three scenarios. It is a file of results. It has no code and none of the
 inputs (sector exposures, weights, adoption speeds), so it does not replace the code. Its US values, unrounded, are 0.41225,
 0.99253 and 1.27817, which round to the printed 0.41, 0.99 and 1.28. Because the authors published a file of results and no
-code, the study stands at 4 of 7 as published and not at 3. The file is used here for one comparison (section 4). It is not
+code, the study stands at 3 of 6 as published and not at 2. The file is used here for one comparison (section 4). It is not
 included in this repository.
 
 The same topic page offers sector results for the US from the authors' 2024 paper ("Miracle or Myth?"). That file is
@@ -82,13 +82,13 @@ and nothing was changed because of it.
 
 **What each reading means for the score.** The census counts a result as matched within 4 percent.
 
-- Match rule: all three values within 4 percent gives level 6 in all six rows. Asking for two of three gives the
-  same. Asking for equal rounded digits is stricter than the census rule. It would give level 6 only in the fourth row
-  if all three must agree, and also in the first row if two of three are enough. The other rows would be level 5.
-- From ten years to one: level 6 under each of the three readings.
-- Exposure: level 6 with either source.
+- Match rule: all three values within 4 percent gives level 5 in all six rows. Asking for two of three gives the
+  same. Asking for equal rounded digits is stricter than the census rule. It would give level 5 only in the fourth row
+  if all three must agree, and also in the first row if two of three are enough. The other rows would be level 4.
+- From ten years to one: level 5 under each of the three readings.
+- Exposure: level 5 with either source.
 - These readings were written before the ruling of 22 December 2026, when current adoption and the speeds, taken as printed, kept
-  the study at level 6. Under the ruling every row that says level 6 is level 7.
+  the study at level 5. Under the ruling every row that says level 5 is level 6.
 
 **The other checks.**
 
