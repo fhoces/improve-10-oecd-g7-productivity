@@ -35,7 +35,7 @@ the data of Figure 12: the predicted average annual labour productivity growth d
 points, for each of the seven countries and the three scenarios. It is a file of results. It has no code and none of the
 inputs (sector exposures, weights, adoption speeds), so it does not replace the code. Its US values, unrounded, are 0.41225,
 0.99253 and 1.27817, which round to the printed 0.41, 0.99 and 1.28. Because the authors published a file of results and no
-code, the study stands at 2 of 6 as published and not at 1. The file is used here for one comparison (section 4). It is not
+code, the study stands at 3 of 6 as published and not at 2. The file is used here for one comparison (section 4). It is not
 included in this repository.
 
 The same topic page offers sector results for the US from the authors' 2024 paper ("Miracle or Myth?"). That file is
@@ -82,13 +82,13 @@ and nothing was changed because of it.
 
 **What each reading means for the score.** The census counts a result as matched within 4 percent.
 
-- Match rule: all three values within 4 percent gives level 4 in all six rows. Asking for two of three gives the
-  same. Asking for equal rounded digits is stricter than the census rule. It would give level 4 only in the fourth row
-  if all three must agree, and also in the first row if two of three are enough. The other rows would be level 3.
-- From ten years to one: level 4 under each of the three readings.
-- Exposure: level 4 with either source.
+- Match rule: all three values within 4 percent gives level 5 in all six rows. Asking for two of three gives the
+  same. Asking for equal rounded digits is stricter than the census rule. It would give level 5 only in the fourth row
+  if all three must agree, and also in the first row if two of three are enough. The other rows would be level 4.
+- From ten years to one: level 5 under each of the three readings.
+- Exposure: level 5 with either source.
 - These readings were written before the ruling of 22 December 2026, when current adoption and the speeds, taken as printed, kept
-  the study at level 4. Under the ruling every row that says level 4 is level 5.
+  the study at level 5. Under the ruling every row that says level 5 is level 6.
 
 **The other checks.**
 
